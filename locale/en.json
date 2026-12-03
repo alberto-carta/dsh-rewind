@@ -1,0 +1,21 @@
+{
+  "meta": {
+    "title": "Restart from a message",
+    "description": "Edit an earlier message and restart the conversation there, with a confirmation and an optional revert of the files changed since."
+  },
+  "edit": "Edit this message",
+  "send": "Continue from here",
+  "cancel": "Cancel",
+  "confirmTitle": "Restart from here?",
+  "confirmBody": "Everything below this message is kept in the original conversation, which stays in the sidebar. A new branch continues from this point.",
+  "confirmFiles": "These files changed after this point and will be reverted:",
+  "confirmNoFiles": "No file changes were recorded, so only the conversation continues.",
+  "confirmUnavailable": "File history is not available for this point, so only the conversation continues.",
+  "revert": "Revert and continue",
+  "keep": "Keep files and continue",
+  "reverting": "Reverting…",
+  "restarted": "Restarted from this message.",
+  "failed": "Could not restart: {message}",
+  "firstTurn": "The first message cannot be restarted this way.",
+  "empty": "The message is empty."
+}
